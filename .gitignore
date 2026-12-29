@@ -1,0 +1,12 @@
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*.lck
+~*.lck
+__pycache__/
+wifi_local.h
+tailnet_local.h
+.env
+.env.*
+!.env.example
