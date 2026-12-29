@@ -1,0 +1,90 @@
+{
+  "checked_on": "2026-12-29",
+  "source": "Gerber downloaded from the PCB item in JLCPCB Order Details",
+  "ordered_design": "ITO-V3-AX-Gerber-with-paste_Y8",
+  "board_mm": [
+    160,
+    100
+  ],
+  "layers": 4,
+  "solder_mask": "Purple",
+  "quantity": 5,
+  "archive_sha256": "02a32700c14cb3db09e2eb01c491cb07ec47025ae809217ffc053ee8c52be73b",
+  "matched_files": 12,
+  "files": [
+    {
+      "ordered_file": "ito-controller-v3-B_Cu.gbl",
+      "repository_file": "fabrication/ito-controller-v3-B_Cu.gbl",
+      "sha256": "0a0b9f4ae7160f9293f664d68c5feddbf9533492ee7011de8746ac55eada28ec",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-B_Mask.gbs",
+      "repository_file": "fabrication/ito-controller-v3-B_Mask.gbs",
+      "sha256": "2172f38ad2b8509d1df42954baf3f1143caf8f776899704337f9dfe6313f26b4",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-B_Silkscreen.gbo",
+      "repository_file": "fabrication/ito-controller-v3-B_Silkscreen.gbo",
+      "sha256": "ae84ae7da3ad6ae25f4506feee39156a616ec9ac9233a7b3afd2ed47f0437809",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-Edge_Cuts.gm1",
+      "repository_file": "fabrication/ito-controller-v3-Edge_Cuts.gm1",
+      "sha256": "7429cc20b0d1e45e79d3fb5e6e0f2d2579e2b3aba80b8ca0b1ffdd514598e818",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-F_Cu.gtl",
+      "repository_file": "fabrication/ito-controller-v3-F_Cu.gtl",
+      "sha256": "e311438d16af6dc279f340f5873ed3bac17ef88cfa60ed0c76d5268539401aab",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-F_Mask.gts",
+      "repository_file": "fabrication/ito-controller-v3-F_Mask.gts",
+      "sha256": "d1d02c25b95da2e081030b5436d8bce3431773770816b9291f0cdac9fe9ecbcc",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-F_Paste.gtp",
+      "repository_file": "stencil/ITO-V3-AX-Top-Paste.gtp",
+      "sha256": "7c9d695c7e34aa72b017e99188058a752222c2daa5f3be258e782ef00bb26097",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-F_Silkscreen.gto",
+      "repository_file": "fabrication/ito-controller-v3-F_Silkscreen.gto",
+      "sha256": "cf0324c9f8ba6b4ab00cac7b8582943264144da1e3471d0500131d5260d70bec",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-In1_Cu.g1",
+      "repository_file": "fabrication/ito-controller-v3-In1_Cu.g1",
+      "sha256": "c71aafcb977ce123feb17ebbbebdec21ea426fe90816a370d3c217ee9926885d",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-In2_Cu.g2",
+      "repository_file": "fabrication/ito-controller-v3-In2_Cu.g2",
+      "sha256": "44c8f89f10e539e7945458970902da2e1ab337a0bbd9f1126eed6ac34f48831b",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-NPTH.drl",
+      "repository_file": "fabrication/ito-controller-v3-NPTH.drl",
+      "sha256": "3c0a199b1f7762a2c5f8b5f98a72b0de69750aa3efa6848bc6cf01e862d89783",
+      "identical": true
+    },
+    {
+      "ordered_file": "ito-controller-v3-PTH.drl",
+      "repository_file": "fabrication/ito-controller-v3-PTH.drl",
+      "sha256": "16ac9513bf71de565ac8cead00633d67fef370885bd9184824afcebd775e8acd",
+      "identical": true
+    }
+  ],
+  "pcb_source_sha256": "7455af10f97df7c50437733edeb646d01f8be3e7d1eb6ee88b52c94ed332ed0f",
+  "scope": "Gerber and paste files are byte-identical. This does not independently prove a unique native CAD source or physical board condition."
+}
