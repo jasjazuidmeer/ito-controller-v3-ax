@@ -1,6 +1,6 @@
 {
   ".gitignore": "c3ec66d933028d686175acb296a1ae4c7490d2ee3c04538a0827be30110c3a60",
-  "README.md": "f0ab606a1ccb850ba3e31eb7637010239d1dd3e15a2fcf636bc3b820613d2f3b",
+  "README.md": "f54c07bc6e4c1d37a66050492cd3ed0915da85cc66c7039bc29eff33544151b3",
   "assembly/BOM-SMT.csv": "259b5ee0e029371fa2c0ba7fa8dfe03dd79bdc7b85da0da12083c1ee060af834",
   "assembly/BOM-all.csv": "6afdf2fe296e416158212bd677aceef87d7cd01a1f56c8e7b77003b503c1a2e7",
   "assembly/CPL-JLC.csv": "d15b05a5112cecfc300fdbafc3f9b1c15b3d442cd0025be76148f83829a8fe8d",
@@ -23,7 +23,8 @@
   "datasheets/Yageo-RC.pdf": "7b6f0ae72708ca4b38126f84b5407a3e970a94cb60bc1a0afdaeb25a23d839bb",
   "datasheets/Yageo-RT.pdf": "00a9148c2958122200e8a93292e389392a795adcfe40562d6ca4f690d1e5d7d1",
   "docs/ASSEMBLY.md": "c862d2e9e847139e40037956f978ac0cccd7fe31c2ddde8dd4d719d96062cdcd",
-  "docs/RELEASE-STATUS.md": "6c3c5c97506b25461952b8b93a8351d406cd7f6986e394f19d48cdfd48d1ab7b",
+  "docs/GERBER-ORDER-COMPARISON.json": "5518c4c35ef2d728243ad06c45efd77ad1666370b01a155c06dd62e0c2b721ca",
+  "docs/RELEASE-STATUS.md": "264a9d1d689733b396f1230bb025b5caf47be8f6b5fc36e0c65b608abe041460",
   "fabrication/README.md": "a27d096e6e0460607d6cc51c2e3fdb6fd63f677add5f25394573324f23ecac20",
   "fabrication/ito-controller-v3-B_Cu.gbl": "0a0b9f4ae7160f9293f664d68c5feddbf9533492ee7011de8746ac55eada28ec",
   "fabrication/ito-controller-v3-B_Mask.gbs": "2172f38ad2b8509d1df42954baf3f1143caf8f776899704337f9dfe6313f26b4",

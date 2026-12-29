@@ -24,7 +24,7 @@ The original downloadable package remains available as [ITO-Controller-V3-AX.zip
 
 ## Status
 
-The local AX candidate adds D101, D201, D301 and D401. The PCB SHA-256 is `7455af10f97df7c50437733edeb646d01f8be3e7d1eb6ee88b52c94ed332ed0f`. The match to the physical JLCPCB order has not been independently confirmed. See [release status](docs/RELEASE-STATUS.md).
+The local AX candidate adds D101, D201, D301 and D401. The PCB SHA-256 is `7455af10f97df7c50437733edeb646d01f8be3e7d1eb6ee88b52c94ed332ed0f`. The 12 Gerber and paste files match the JLCPCB order download byte for byte. See [release status](docs/RELEASE-STATUS.md) and [comparison report](docs/GERBER-ORDER-COMPARISON.json).
 
 The included ESP32-S3 source is a revision-L reference port. It has not been qualified for AX and must not be used to energize AX hardware. See [firmware status](firmware/README.md).
 
